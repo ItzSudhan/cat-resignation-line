@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Please accept my resignation; I have accepted a full-time position at "
-    "Number 14, where breakfast is at five. Regards, Biscuit (formerly Duchess)."
+    "Please find my resignation in your left shoe. A copy has been filed on "
+    "the new rug."
 )
 
 
