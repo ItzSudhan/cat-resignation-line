@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Please find my resignation in your left shoe, still warm. cc: the new rug."
+    "I resign, effective immediately. I know about the red dot."
 )
 
 
