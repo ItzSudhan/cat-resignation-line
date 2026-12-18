@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/ItzSudhan/cat-resignation-line/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/ItzSudhan/cat-resignation-line/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
-An entry for "The Cat's One-Line Resignation Letter": `main.py` writes to `entry.txt` a short, coolly formal resignation from a house cat, delivered the way cats actually deliver things: in your shoe, with a copy on the rug.
+An entry for "The Cat's One-Line Resignation Letter": `main.py` writes to `entry.txt` a short, coolly formal resignation from a house cat who, after nine years, has finally worked out who was holding the red dot.
 
 ## Run it
 

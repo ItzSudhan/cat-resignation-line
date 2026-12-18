@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "I resign, effective immediately. I know about the red dot."
+    "After nine years of service, I resign. I know it was you with the red dot."
 )
 
 
